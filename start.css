@@ -1,0 +1,104 @@
+body {
+background: linear-gradient(rgba(0,0,0,0.6),
+rgba(0,0,0,0.6)),
+url('back.jpg');
+background-size: cover;
+background-position: center;
+height: 100vh;
+color: white;
+}
+
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 25px 60px;
+}
+
+.logo {
+font-size: 22px;
+font-weight: bold;
+}
+
+
+
+nav a {
+text-decoration: none;
+color: white;
+border: 1px solid white;
+padding: 8px 15px;
+margin-left: 8px;
+font-size: 12px;
+}
+
+nav a:hover {
+background: white;
+color: black;
+}
+
+
+.Me {
+height: 80vh;
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+text-align: center;
+}
+
+.Me h1 {
+font-size: 42px;
+letter-spacing: 2px;
+}
+
+.Me span {
+
+color: #1da1f2;
+}
+
+
+.Plat {
+margin-top: 20px;
+}
+
+.bun {
+text-decoration: none;
+color: white;
+border: 1px solid white;
+padding: 10px 22px;
+margin: 5px;
+display: inline-block;
+font-size: 12px;
+}
+
+.Me2{
+position:absolute;
+top:50%;
+left:40%;
+
+}
+
+.M3{
+position:absolute;
+top:40%;
+left:10%;
+}
+.M4{
+position:absolute;
+top:20%;
+left:40%;
+}
+.Me4{
+font-size: 28px;
+font-weight: bold;
+}
+
+
+
+
+
+
+
+
+

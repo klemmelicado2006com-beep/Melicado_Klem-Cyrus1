@@ -1,0 +1,23 @@
+<DOCTYPE! html>
+<html>
+<head>
+<title>Personal Images</title>
+<link rel="stylesheet" href="start.css">
+</head>
+
+<body>
+<header>
+<div class="logo"><img src=>
+<nav>
+
+<a href="">Personal Information</a>
+<a href="">Personal Images</a>
+
+</nav>
+</header>
+
+<div class="Me4">
+<h1>Me and my Family</h1>
+
+<img src="C:\Users\2pc7\Downloads\fam.jpg" width="100" height="100">
+<img src="C:\Users\2pc7\Downloads\fam2.jpg" width="100" height="100">
